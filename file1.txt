@@ -1,2 +1,8 @@
 helloooooo
+<<<<<<< HEAD
 pragnaaaaa
+=======
+im pragnaaaaa
+>>>>>>> feature1
+
+leooooooooo
